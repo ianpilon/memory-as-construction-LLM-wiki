@@ -2,7 +2,7 @@
 
 **Summary**: Contradictions between sources, load-bearing assumptions that need further work, and flags for follow-up. Maintained as an explicit list rather than buried in concept pages.
 
-**Last updated**: 2026-05-27
+**Last updated**: 2026-12-17
 
 ---
 
@@ -39,6 +39,15 @@ The remaining substrate question, whether Levin's layer (genuine substrate flexi
 
 **Status**: open, and directly relevant to deployment. NapMem's ablation shows navigation beats passive retrieval. The Proactive Memory Agent's ablation shows selective intervention beats both passive full-bank exposure and always-on injection. The two results are not directly head-to-head (different benchmarks, different tasks), but they imply different architectural bets. NapMem trains one model to do both jobs; the Proactive Memory Agent keeps the action agent untouched and adds a cheaper sidecar. The split is easier to deploy against frontier closed models and lets the memory agent be sized independently. Which is the better substrate for an identity-coherent agent over long horizons is unresolved. See [selective-intervention](/selective-intervention).
 
+### 5. Where do goals come from, and can machines have their own?
+
+- **Schleisman**: goals in living things come from the need to survive. Current AI does not care if it is shut off, so its goals come entirely from outside. She doubts how far current in-silico architectures will get, and sees better episodic memory as one route toward agency.
+- **Levin**: agrees nothing in these architectures encodes goals, but argues biology has no good account of its goals either. Even simple deterministic programs do things their code does not ask for, and he places machines and living things on one spectrum.
+
+(source: Levin Schleisman conversation transcript.txt, 15:53, 17:09 and 34:33)
+
+**Status**: open (added 2026-12-17). They agree on the facts about current architectures and disagree on whether architecture is where goals come from. Levin's side leans on lab work that was in progress at the time of recording. See [where-goals-come-from](/where-goals-come-from).
+
 ## Load-bearing assumptions
 
 ### A. Synaptic machinery is for interpretation, not storage
@@ -64,6 +73,8 @@ These are referenced in the corpus and worth potential follow-up sources:
 - **Lisa Feldman Barrett's constructed-emotion theory**. Surfaced in the comments. A primary Barrett source would strengthen [constructed-emotion-barrett](/constructed-emotion-barrett).
 - **Rathbone et al. (2008) on identity transitions**. Cited by Youssef but not in the corpus.
 - **Madan (2024) on Episodic Future Thinking**. Cited by Youssef but not in the corpus.
+- **Schleisman and Davis on an episodic memory model for AI**. Mentioned in [source-levin-schleisman-conversation](/source-levin-schleisman-conversation); would ground [llm-as-semantic-memory](/llm-as-semantic-memory).
+- **Levin lab on sorting algorithms, causal emergence, and memory erasure in chemical networks**. Mentioned in the same conversation; would ground [learning-ratchet](/learning-ratchet) and [where-goals-come-from](/where-goals-come-from).
 
 ## Related pages
 
@@ -72,3 +83,4 @@ These are referenced in the corpus and worth potential follow-up sources:
 - [confabulation-as-feature](/confabulation-as-feature)
 - [coherence-vs-correspondence](/coherence-vs-correspondence)
 - [five-principles-ai-memory-lacks](/five-principles-ai-memory-lacks)
+- [where-goals-come-from](/where-goals-come-from)

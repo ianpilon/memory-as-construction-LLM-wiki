@@ -57,6 +57,14 @@
   "memory-as-intervention": "Memory as Intervention",
   "proactive-memory-agent": "Proactive Memory Agent",
   "selective-intervention": "Selective Intervention",
+  "-- conversation --": {
+    "type": "separator",
+    "title": "Levin and Schleisman in Conversation"
+  },
+  "llm-as-semantic-memory": "LLM as Semantic Memory",
+  "continual-learning-gap": "Continual Learning Gap",
+  "learning-ratchet": "Learning Ratchet",
+  "where-goals-come-from": "Where Goals Come From",
   "-- clinical --": {
     "type": "separator",
     "title": "Clinical and Case Studies"
@@ -82,6 +90,7 @@
   "source-proactive-memory": "Proactive Memory (Meta)",
   "source-bongard-levin-polycomputing": "Polycomputing (Bongard & Levin)",
   "schleisman-promise-of-agi-neuroscience": "Schleisman: Promise of AGI",
+  "source-levin-schleisman-conversation": "Levin & Schleisman (video)",
   "-- process --": {
     "type": "separator",
     "title": "Process"

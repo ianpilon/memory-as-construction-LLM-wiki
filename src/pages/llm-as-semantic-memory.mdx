@@ -1,0 +1,47 @@
+# LLM as Semantic Memory
+
+**Summary**: Katrina Schleisman's framing that a language model's trained parameters work roughly like human semantic memory (general knowledge), while what agents lack is episodic memory (what just happened). Most current agent memory is a rudimentary episodic layer bolted on.
+
+**Sources**: Levin Schleisman conversation transcript.txt
+
+**Last updated**: 2026-12-17
+
+---
+
+## Two kinds of memory
+
+Cognitive science separates two memory subsystems (source: Levin Schleisman conversation transcript.txt, 07:19):
+
+- **Episodic memory**: memories of specific experiences, stored and creatively constructed. See [episodic-memory](/episodic-memory).
+- **Semantic memory**: abstracted facts about the world. Schleisman's example: she knows George Washington was the first president of the United States, but has long forgotten the moment she learned it. The experience is gone; the abstraction stayed.
+
+How the brain gets from specific experiences to abstractions is still an active research question.
+
+## The mapping to language models
+
+Schleisman's point (source: Levin Schleisman conversation transcript.txt, 24:23) is that the giant parameter space of an LLM, trained on all kinds of language, is "a little bit, if you squint, like a semantic memory model": a general knowledge base. What the model does not have is the ability to say what happened five minutes ago, or yesterday.
+
+That missing piece is exactly what agent frameworks are trying to add. The usual approach is to store the prompt history in a database and look things up in it. She calls this "a totally reasonable first pass at what an episodic memory structure would look like, but it's very rudimentary."
+
+## Why it matters for the wiki
+
+This gives the wiki a clean way to place its engineering sources:
+
+- The model's weights are the semantic layer.
+- [NapMem's pyramid](/memory-pyramid) and the [Proactive Memory Agent's bank](/proactive-memory-agent) are attempts at a better episodic layer: structured, navigated, and used selectively instead of dumped into a store.
+- Conway's [self-memory-system](/self-memory-system) suggests the two layers should not be separate silos: episodic memories survive only when they connect to conceptual knowledge.
+
+Schleisman's bet is that building the episodic layer on biological models of episodic memory could give more than engineered capability. It might let unplanned capacities appear, which connects to Levin's point in [where-goals-come-from](/where-goals-come-from). She and Eric Davis have a paper working toward an algorithmic episodic memory model for AI; it is not yet in this wiki.
+
+## Limits
+
+This is an analogy offered in conversation, framed by Schleisman herself with "if you squint." The parameters of a model are not literally a semantic memory system, and [computational-theory-of-mind-critique](/computational-theory-of-mind-critique) lists reasons LLMs differ from brains.
+
+## Related pages
+
+- [episodic-memory](/episodic-memory)
+- [source-levin-schleisman-conversation](/source-levin-schleisman-conversation)
+- [memory-pyramid](/memory-pyramid)
+- [continual-learning-gap](/continual-learning-gap)
+- [five-principles-ai-memory-lacks](/five-principles-ai-memory-lacks)
+- [computational-theory-of-mind-critique](/computational-theory-of-mind-critique)
