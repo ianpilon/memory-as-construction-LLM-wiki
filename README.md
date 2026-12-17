@@ -1,5 +1,7 @@
 # Memory as Construction
 
+> **Part of my memory work:** [Start here](https://ianpilon.github.io/memory/) · **1 · Idea** (this repo) · [2 · Blueprint](https://ianpilon.github.io/agent-memory-architecture/) · [3 · Build](https://ianpilon.github.io/hermes-foundational-memory/) · [Picture](https://ianpilon.github.io/agent-memory-architecture/living-loop.html) · [Playground](https://ianpilon.github.io/memory-field-notes/)
+
 A Karpathy-style LLM wiki on memory, identity, and the construction question. The central thesis: **memory is not storage to be retrieved; it is the construction process by which an agent persists across time.** Five converging arguments support it, from psychology, biology, and AI engineering.
 
 **Live:** https://memory-as-construction-site.vercel.app
